@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/* Base Transitions for Seamless Theme Switching */
+html, body {
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  letter-spacing: -0.015em;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: -0.02em;
+}
+
+/* ==========================================================================
+   CANVAS DOT-GRID BACKGROUNDS (Light Mode Default & Dark Mode)
+   ========================================================================== */
+
+/* LIGHT MODE CANVAS (Default) */
+.bg-canvas-dots {
+  background-color: #F8FAFC;
+  background-image: radial-gradient(circle at 1px 1px, rgba(100, 116, 139, 0.22) 1.5px, transparent 0);
+  background-size: 28px 28px;
+}
+
+.bg-canvas-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+}
+
+/* DARK MODE CANVAS */
+.dark .bg-canvas-dots {
+  background-color: #0B0F19;
+  background-image: radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.12) 1.5px, transparent 0);
+  background-size: 28px 28px;
+}
+
+.dark .bg-canvas-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* ==========================================================================
+   GLASS PANELS & CARDS
+   ========================================================================== */
+
+/* LIGHT MODE PANEL (Default) */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel:hover {
+  background: #FFFFFF;
+  border-color: rgba(2, 132, 199, 0.5);
+  box-shadow: 0 10px 30px -10px rgba(2, 132, 199, 0.15);
+}
+
+/* DARK MODE PANEL */
+.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(51, 65, 85, 0.6);
+  box-shadow: none;
+}
+
+.dark .glass-panel:hover {
+  background: rgba(30, 41, 59, 0.85);
+  border-color: rgba(6, 182, 212, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(6, 182, 212, 0.35);
+}
+
+/* FLOATING NAV */
+.floating-nav {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.08);
+  transition: all 0.3s ease;
+}
+
+.dark .floating-nav {
+  background: rgba(11, 15, 25, 0.88);
+  border: 1px solid rgba(51, 65, 85, 0.8);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================================================
+   PROJECT CARDS & IMAGE CONTAINERS
+   ========================================================================== */
+
+/* LIGHT MODE PROJECT CARD */
+.project-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.05);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-card:hover {
+  border-color: #0284C7;
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(2, 132, 199, 0.18);
+}
+
+/* DARK MODE PROJECT CARD */
+.dark .project-card {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(51, 65, 85, 0.6);
+  box-shadow: none;
+}
+
+.dark .project-card:hover {
+  border-color: rgba(6, 182, 212, 0.6);
+  box-shadow: 0 16px 36px -10px rgba(6, 182, 212, 0.25);
+}
+
+/* Image Slot Container with Zoom Indicator */
+.project-image-box {
+  position: relative;
+  overflow: hidden;
+  background-color: #0F172A;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.dark .project-image-box {
+  border-bottom: 1px solid #1E293B;
+}
+
+.project-image-box img {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-card:hover .project-image-box img {
+  transform: scale(1.03);
+}
+
+.zoom-overlay {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.project-image-box:hover .zoom-overlay {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   IMAGE LIGHTBOX MODAL
+   ========================================================================== */
+#lightbox-modal {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+#lightbox-modal.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#lightbox-img {
+  max-height: 85vh;
+  max-width: 92vw;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.85);
+  transform: scale(0.95);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#lightbox-modal.active #lightbox-img {
+  transform: scale(1);
+}
+
+/* ==========================================================================
+   TERMINAL & CONSOLE
+   ========================================================================== */
+.terminal-window {
+  background: #05080E;
+  border: 1px solid #1E293B;
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4);
+}
+
+.dark .terminal-window {
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.8);
+}
+
+.terminal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+
+/* ==========================================================================
+   ACCORDION ANIMATIONS
+   ========================================================================== */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease, margin 0.3s ease;
+  opacity: 0;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 350px;
+  opacity: 1;
+  margin-top: 0.75rem;
+}
+
+.faq-icon {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+  color: #0284C7;
+}
+
+.dark .faq-item.active .faq-icon {
+  color: #06B6D4;
+}
+
+/* ==========================================================================
+   TOAST & SCROLLBAR
+   ========================================================================== */
+#toast {
+  transform: translateY(100px);
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+.dark ::-webkit-scrollbar-track {
+  background: #080B11;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #1E293B;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0284C7;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #06B6D4;
+}

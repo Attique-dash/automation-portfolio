@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Attique | AI Automation Specialist | n8n • Make • AI Workflows</title>
+  <meta name="description" content="Muhammad Attique — AI Automation Specialist specializing in n8n, Make, AI/LLMs, and Real Estate Lead Generation & Operations.">
+
+  <!-- Tailwind CSS CDN with Class-based Dark Mode -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            accentCyan: '#06B6D4',
+            accentN8N: '#FF6D5A',
+            accentMake: '#8B5CF6',
+            accentEmerald: '#10B981',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Prevent flash of wrong theme: default is LIGHT mode unless localStorage explicitly says 'dark' -->
+  <script>
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon glyph -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2240%22 fill=%22%230284C7%22/></svg>">
+</head>
+
+<body class="bg-[#F8FAFC] dark:bg-[#080B11] text-slate-900 dark:text-[#F1F5F9] antialiased selection:bg-cyan-500 selection:text-slate-950 font-sans transition-colors duration-200 overflow-x-hidden">
+
+  <!-- Top System Status Bar -->
+  <div class="bg-slate-100 dark:bg-[#0B0F19] border-b border-slate-200 dark:border-slate-800/80 text-[11px] sm:text-xs py-2 px-4 text-center font-mono text-slate-600 dark:text-slate-400 flex items-center justify-center gap-2 sm:gap-3 transition-colors">
+    <span class="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold shrink-0">
+      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+      WORKFLOW ENGINES OPERATIONAL
+    </span>
+    <span class="hidden md:inline text-slate-300 dark:text-slate-700">|</span>
+    <span class="hidden md:inline">n8n · Make · Groq LLMs · Webhook Endpoints · Real Estate Pipelines</span>
+    <span class="hidden sm:inline text-slate-300 dark:text-slate-700">|</span>
+    <span class="text-cyan-600 dark:text-cyan-400 font-medium">Available for Client Deployments</span>
+  </div>
+
+  <!-- FLOATING NAVIGATION BAR WITH THEME TOGGLE -->
+  <header class="sticky top-3 sm:top-4 z-40 px-3 sm:px-8 max-w-7xl mx-auto">
+    <div class="floating-nav rounded-2xl px-3.5 sm:px-5 py-2.5 sm:py-3 flex items-center justify-between">
+      
+      <!-- Brand Logo: Automation Node Glyph -->
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3 group">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-900 dark:bg-slate-950 border border-slate-700 p-2 flex items-center justify-center shadow-md group-hover:border-cyan-500 transition-all shrink-0">
+          <svg class="w-full h-full text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <circle cx="5" cy="6" r="3" stroke-width="2" fill="#080B11" />
+            <circle cx="19" cy="8" r="3.5" stroke-width="2" class="text-purple-400" fill="#080B11" />
+            <circle cx="9" cy="18" r="3" stroke-width="2" class="text-emerald-400" fill="#080B11" />
+            <path d="M7.8 7.2 C 12 8.5, 14 6.5, 15.5 7.5" stroke-width="1.8" stroke="currentColor" stroke-dasharray="2 1" />
+            <path d="M6.5 8.8 C 7 12, 7 14, 8 15.2" stroke-width="1.8" stroke="currentColor" />
+            <path d="M16.5 10.5 C 14 14, 13 16, 11.8 17" stroke-width="1.8" class="text-purple-400" />
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-bold tracking-tight text-xs sm:text-sm text-slate-950 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">ATTIQUE<span class="text-cyan-600 dark:text-cyan-400">.AI</span></span>
+          <span class="text-[8px] sm:text-[9px] font-mono text-slate-500 dark:text-slate-400 uppercase tracking-widest -mt-0.5">Automation</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-xs font-mono text-slate-600 dark:text-slate-300">
+        <a href="#pipeline" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">01. ARCHITECTURE</a>
+        <a href="#console" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">02. LIVE LOGS</a>
+        <a href="#audit" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">03. ROI AUDIT</a>
+        <a href="#work" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">04. WORKFLOWS</a>
+        <a href="#skills" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">05. STACK</a>
+        <a href="#faq" class="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">06. FAQ</a>
+      </nav>
+
+      <!-- Right Action Group: Theme Switcher & Deploy Button -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        
+        <!-- THEME TOGGLE BUTTON -->
+        <button id="theme-toggle-btn" class="p-2 sm:px-3 sm:py-1.5 rounded-xl text-xs font-mono border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-cyan-500 transition-all flex items-center gap-1.5 shadow-sm" aria-label="Toggle Theme">
+          <svg id="theme-icon-sun" class="w-4 h-4 text-amber-400 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg id="theme-icon-moon" class="w-4 h-4 text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+          <span id="theme-toggle-text" class="hidden sm:inline font-bold">DARK</span>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="px-3 sm:px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-cyan-500 hover:bg-cyan-400 text-slate-950 shadow-md shadow-cyan-500/20 flex items-center gap-1 transition-all shrink-0">
+          <span>Deploy</span>
+          <span>→</span>
+        </a>
+
+        <!-- Mobile Menu Trigger -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-600 dark:text-slate-300 hover:text-black dark:hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+          <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden mt-2 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-2xl">
+      <div class="flex flex-col gap-3 text-xs font-mono">
+        <a href="#pipeline" class="hover:text-cyan-600 dark:hover:text-cyan-400 py-1.5 border-b border-slate-100 dark:border-slate-800 text-slate-700 dark:text-slate-300">01. ARCHITECTURE</a>
+        <a href="#console" class="hover:text-cyan-600 dark:hover:text-cyan-400 py-1.5 border-b border-slate-100 dark:border-slate-800 text-slate-700 dark:text-slate-300">02. LIVE LOGS</a>
+        <a href="#audit" class="hover:text-cyan-600 dark:hover:text-cyan-400 py-1.5 border-b border-slate-100 dark:border-slate-800 text-slate-700 dark:text-slate-300">03. ROI AUDIT</a>
+        <a href="#work" class="hover:text-cyan-600 dark:hover:text-cyan-400 py-1.5 border-b border-slate-100 dark:border-slate-800 text-slate-700 dark:text-slate-300">04. FEATURED WORKFLOWS</a>
+        <a href="#skills" class="hover:text-cyan-600 dark:hover:text-cyan-400 py-1.5 border-b border-slate-100 dark:border-slate-800 text-slate-700 dark:text-slate-300">05. TECHNICAL STACK</a>
+        <a href="#faq" class="hover:text-cyan-600 dark:hover:text-cyan-400 py-1.5 border-b border-slate-100 dark:border-slate-800 text-slate-700 dark:text-slate-300">06. FAQ</a>
+        <a href="#contact" class="hover:text-cyan-600 dark:hover:text-cyan-400 py-1.5 text-cyan-600 dark:text-cyan-400 font-bold">07. CONTACT MUHAMMAD</a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- HERO SECTION: AI AUTOMATION PIPELINE -->
+  <section id="pipeline" class="relative pt-12 pb-20 md:pt-24 md:pb-32 bg-canvas-dots overflow-hidden">
+    
+    <!-- Ambient Tech Glows -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] sm:w-[600px] h-[350px] bg-cyan-500/10 dark:bg-cyan-500/15 blur-[130px] pointer-events-none rounded-full"></div>
+    <div class="absolute top-1/3 right-4 w-[280px] sm:w-[400px] h-[300px] bg-purple-500/10 dark:bg-purple-500/15 blur-[120px] pointer-events-none rounded-full"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-10 relative z-10">
+      
+      <div class="max-w-4xl mx-auto text-center mb-12 sm:mb-16">
+        
+        <!-- Eyebrow Badge -->
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700/80 mb-5 sm:mb-6 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-cyan-500 animate-ping shrink-0"></span>
+          <span class="font-mono text-[10px] sm:text-xs uppercase tracking-wider text-cyan-700 dark:text-cyan-300 font-semibold">
+            AI AUTOMATION SPECIALIST · n8n • MAKE • AI WORKFLOWS
+          </span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="text-3xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-slate-950 dark:text-white leading-[1.12] sm:leading-[1.08] mb-5 sm:mb-6">
+          Architecting Autonomous AI & Business Workflows.
+          <span class="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 via-purple-600 to-pink-600 dark:from-cyan-400 dark:via-purple-300 dark:to-pink-400 mt-1 sm:mt-2">
+            Zero Manual Drag.
+          </span>
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-sm sm:text-lg text-slate-600 dark:text-slate-400 font-normal max-w-2xl mx-auto leading-relaxed mb-8 sm:mb-10 px-2">
+          Transforming complex operations into self-healing, deterministic pipelines with <span class="text-slate-900 dark:text-white font-semibold">n8n</span>, <span class="text-slate-900 dark:text-white font-semibold">Make</span>, and <span class="text-slate-900 dark:text-white font-semibold">LLMs</span>. Specializing in Real Estate lead generation, AI qualification, and instant CRM synchronization.
+        </p>
+
+        <!-- CTA Action Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-5">
+          <a href="#work" class="w-full sm:w-auto px-6 sm:px-7 py-3.5 rounded-xl text-xs sm:text-sm font-semibold bg-cyan-500 text-slate-950 hover:bg-cyan-400 shadow-lg shadow-cyan-500/25 flex items-center justify-center gap-2 transition-all">
+            <span>Explore Automation Systems</span>
+            <span class="font-mono text-base">→</span>
+          </a>
+
+          <button onclick="copyToClipboard('attiqueshafeeq246@gmail.com', 'Email copied: attiqueshafeeq246@gmail.com')" class="w-full sm:w-auto px-5 sm:px-6 py-3.5 rounded-xl text-xs sm:text-sm font-mono font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/90 hover:border-slate-400 dark:hover:border-slate-500 text-slate-800 dark:text-slate-200 flex items-center justify-center gap-2 shadow-sm transition-all">
+            <svg class="w-4 h-4 text-cyan-600 dark:text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>Copy Contact Email</span>
+          </button>
+        </div>
+
+      </div>
+
+
+      <!-- HERO INTERACTIVE WORKFLOW CANVAS VISUALIZER -->
+      <div class="max-w-5xl mx-auto">
+        <div class="bg-white dark:bg-slate-950/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-8 shadow-xl dark:shadow-2xl relative overflow-hidden transition-colors">
+          
+          <div class="absolute inset-0 bg-canvas-grid opacity-40 dark:opacity-30 pointer-events-none"></div>
+
+          <!-- Top Canvas Status Header -->
+          <div class="flex items-center justify-between pb-4 sm:pb-6 mb-4 sm:mb-6 border-b border-slate-100 dark:border-slate-800/80 relative z-10">
+            <div class="flex items-center gap-2 sm:gap-3">
+              <div class="flex gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-red-400 inline-block"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-yellow-400 inline-block"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-green-400 inline-block"></span>
+              </div>
+              <span class="font-mono text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 truncate max-w-[160px] sm:max-w-none">canvas: <strong class="text-slate-900 dark:text-white">real_estate_ai_lead_router.n8n</strong></span>
+            </div>
+            
+            <div class="flex items-center gap-2 font-mono text-[10px] sm:text-[11px]">
+              <span class="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950 border border-emerald-300 dark:border-emerald-800 text-emerald-800 dark:text-emerald-400 flex items-center gap-1 font-semibold">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                ACTIVE
+              </span>
+              <span class="hidden sm:inline text-slate-500">142ms</span>
+            </div>
+          </div>
+
+          <!-- Interactive Node Pipeline (Fully responsive grid: 1 col on mobile, 2 on tablet, 4 on desktop) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 relative z-10">
+            
+            <!-- Node 1: Webhook -->
+            <div class="workflow-node group cursor-pointer p-3.5 sm:p-4 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-cyan-500/40 hover:border-cyan-500 transition-all flex flex-col justify-between" data-node="webhook">
+              <div class="flex items-center justify-between mb-2 sm:mb-3">
+                <span class="font-mono text-[9px] sm:text-[10px] tracking-wider text-cyan-700 dark:text-cyan-400 uppercase font-semibold">TRIGGER · 01</span>
+                <div class="w-2 h-2 rounded-full bg-cyan-500"></div>
+              </div>
+              <div class="flex items-center gap-2.5 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-cyan-100 dark:bg-cyan-950/80 border border-cyan-300 dark:border-cyan-700/60 flex items-center justify-center text-cyan-600 dark:text-cyan-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">Webhook Intake</div>
+                  <div class="text-[10px] sm:text-[11px] font-mono text-slate-500 dark:text-slate-400">HTTP POST Listener</div>
+                </div>
+              </div>
+              <div class="mt-2 pt-2 border-t border-slate-200 dark:border-slate-800/80 font-mono text-[9px] sm:text-[10px] text-cyan-700 dark:text-cyan-300 font-medium">
+                Payload validated · 200 OK
+              </div>
+            </div>
+
+            <!-- Node 2: Groq / OpenAI LLM -->
+            <div class="workflow-node group cursor-pointer p-3.5 sm:p-4 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-purple-500/40 hover:border-purple-500 transition-all flex flex-col justify-between" data-node="groq">
+              <div class="flex items-center justify-between mb-2 sm:mb-3">
+                <span class="font-mono text-[9px] sm:text-[10px] tracking-wider text-purple-700 dark:text-purple-400 uppercase font-semibold">AI AGENT · 02</span>
+                <div class="w-2 h-2 rounded-full bg-purple-500"></div>
+              </div>
+              <div class="flex items-center gap-2.5 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-purple-100 dark:bg-purple-950/80 border border-purple-300 dark:border-purple-700/60 flex items-center justify-center text-purple-600 dark:text-purple-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">Groq AI Engine</div>
+                  <div class="text-[10px] sm:text-[11px] font-mono text-slate-500 dark:text-slate-400">Lead Score & Intent</div>
+                </div>
+              </div>
+              <div class="mt-2 pt-2 border-t border-slate-200 dark:border-slate-800/80 font-mono text-[9px] sm:text-[10px] text-purple-700 dark:text-purple-300 font-medium">
+                Score: 94/100 · High Intent
+              </div>
+            </div>
+
+            <!-- Node 3: Conditional Router -->
+            <div class="workflow-node group cursor-pointer p-3.5 sm:p-4 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-amber-500/40 hover:border-amber-500 transition-all flex flex-col justify-between" data-node="router">
+              <div class="flex items-center justify-between mb-2 sm:mb-3">
+                <span class="font-mono text-[9px] sm:text-[10px] tracking-wider text-amber-700 dark:text-amber-400 uppercase font-semibold">LOGIC · 03</span>
+                <div class="w-2 h-2 rounded-full bg-amber-500"></div>
+              </div>
+              <div class="flex items-center gap-2.5 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-amber-100 dark:bg-amber-950/80 border border-amber-300 dark:border-amber-700/60 flex items-center justify-center text-amber-600 dark:text-amber-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">Smart Router</div>
+                  <div class="text-[10px] sm:text-[11px] font-mono text-slate-500 dark:text-slate-400">Conditional Split</div>
+                </div>
+              </div>
+              <div class="mt-2 pt-2 border-t border-slate-200 dark:border-slate-800/80 font-mono text-[9px] sm:text-[10px] text-amber-700 dark:text-amber-300 font-medium">
+                Priority Branch Active
+              </div>
+            </div>
+
+            <!-- Node 4: CRM & Slack -->
+            <div class="workflow-node group cursor-pointer p-3.5 sm:p-4 rounded-xl bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-emerald-500/40 hover:border-emerald-500 transition-all flex flex-col justify-between" data-node="crm">
+              <div class="flex items-center justify-between mb-2 sm:mb-3">
+                <span class="font-mono text-[9px] sm:text-[10px] tracking-wider text-emerald-700 dark:text-emerald-400 uppercase font-semibold">STORAGE & ALERT · 04</span>
+                <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+              </div>
+              <div class="flex items-center gap-2.5 mb-2">
+                <div class="w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-950/80 border border-emerald-300 dark:border-emerald-700/60 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">Airtable + Slack</div>
+                  <div class="text-[10px] sm:text-[11px] font-mono text-slate-500 dark:text-slate-400">Sync & Instant Ping</div>
+                </div>
+              </div>
+              <div class="mt-2 pt-2 border-t border-slate-200 dark:border-slate-800/80 font-mono text-[9px] sm:text-[10px] text-emerald-700 dark:text-emerald-300 font-medium">
+                Record synced & alerted
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Node Inspector Bar below canvas -->
+          <div class="mt-4 sm:mt-6 pt-3 sm:pt-4 border-t border-slate-100 dark:border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-mono text-slate-500 dark:text-slate-400">
+            <div class="flex items-center gap-1.5">
+              <span class="text-cyan-600 dark:text-cyan-400 font-bold shrink-0">INFO:</span>
+              <span id="node-inspector-text" class="truncate">Click any node above to inspect runtime execution payload and logic</span>
+            </div>
+            <span class="text-[10px] sm:text-[11px] text-slate-400 dark:text-slate-500 shrink-0">Self-healing retry logic configured</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- LIVE WEBHOOK & EXECUTION CONSOLE SIMULATOR -->
+  <section id="console" class="py-16 sm:py-20 bg-slate-900 text-white border-y border-slate-800 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center">
+        
+        <!-- Left: Context -->
+        <div class="lg:col-span-5">
+          <div class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-cyan-400 mb-3 font-semibold">
+            <span>● 02. LIVE RUNTIME OBSERVABILITY</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-4 leading-tight">
+            Workflows built for scale, speed, & zero human failure.
+          </h2>
+          <p class="text-slate-400 text-xs sm:text-base leading-relaxed mb-6">
+            Production automations are not static scripts. They continuously ingest messy external webhooks, parse unpredictable JSON payloads, trigger LLM evaluation in milliseconds, and ensure your CRM never drops a prospect.
+          </p>
+
+          <div class="space-y-2.5 font-mono text-xs text-slate-300">
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 shrink-0"></span>
+              <span>Sub-200ms Groq & OpenAI inference pipelines</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+              <span>Automatic error containment & fallback alerts</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-purple-400 shrink-0"></span>
+              <span>Strict JSON schema validation & sanitization</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Live Terminal Console -->
+        <div class="lg:col-span-7">
+          <div class="terminal-window rounded-2xl overflow-hidden">
+            
+            <!-- Terminal Title Bar -->
+            <div class="bg-[#0A0E17] px-3.5 sm:px-4 py-2.5 sm:py-3 border-b border-slate-800 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-red-500/80 inline-block"></span>
+                <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-yellow-500/80 inline-block"></span>
+                <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-green-500/80 inline-block"></span>
+                <span class="font-mono text-[10px] sm:text-xs text-slate-400 ml-2 truncate max-w-[150px] sm:max-w-none">worker@n8n: /var/log/webhook-stream.log</span>
+              </div>
+              <span class="font-mono text-[9px] sm:text-[10px] text-emerald-400 bg-emerald-950/70 border border-emerald-800 px-2 py-0.5 rounded shrink-0">
+                ● LIVE
+              </span>
+            </div>
+
+            <!-- Terminal Stream Body -->
+            <div id="terminal-logs" class="terminal-scroll p-3.5 sm:p-4 h-60 sm:h-64 overflow-y-auto font-mono text-[11px] sm:text-xs bg-[#05080E] space-y-1">
+              <!-- Logs dynamically generated by script.js -->
+            </div>
+
+            <!-- Terminal Footer -->
+            <div class="bg-[#0A0E17] px-3.5 sm:px-4 py-2 border-t border-slate-800 text-[10px] sm:text-[11px] font-mono text-slate-500 flex justify-between items-center">
+              <span>Production event stream</span>
+              <span class="text-cyan-400 font-semibold">STATUS: 200 OK</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- MEASURABLE BUSINESS IMPACT / ROI AUDIT SECTION -->
+  <section id="audit" class="py-16 sm:py-24 bg-[#F8FAFC] dark:bg-[#080B11] bg-canvas-dots relative transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-10">
+      
+      <div class="max-w-3xl mb-10 sm:mb-14">
+        <div class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-cyan-600 dark:text-cyan-400 mb-3 font-semibold">
+          <span>● 03. BUSINESS IMPACT</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-950 dark:text-white tracking-tight mb-3 sm:mb-4">
+          The Automation ROI Audit.
+        </h2>
+        <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-base leading-relaxed">
+          How many manual hours are currently wasted each week on routine copy-pasting, lead sorting, and manual status updates?
+        </p>
+      </div>
+
+      <!-- ROI Card -->
+      <div class="glass-panel rounded-2xl p-5 sm:p-10 border border-slate-200 dark:border-slate-800">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+          
+          <!-- Stat Summary -->
+          <div class="lg:col-span-4 pb-6 sm:pb-8 lg:pb-0 lg:border-r border-slate-200 dark:border-slate-800">
+            <div class="font-mono text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 uppercase tracking-widest mb-1.5 sm:mb-2">BENCHMARK RECOVERY</div>
+            <div class="text-5xl sm:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-purple-600 dark:from-cyan-400 dark:to-purple-400 tracking-tight">
+              24+
+            </div>
+            <div class="text-base sm:text-lg text-slate-900 dark:text-white font-medium mt-1">Hours recovered weekly</div>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 mt-2 font-mono">Based on typical real estate & multi-app business operations</p>
+            
+            <a href="#contact" class="mt-5 sm:mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-mono font-semibold bg-cyan-500 text-slate-950 hover:bg-cyan-400 transition-all shadow-sm">
+              <span>Request Custom Workflow Audit</span>
+              <span>→</span>
+            </a>
+          </div>
+
+          <!-- Itemized Breakdown -->
+          <div class="lg:col-span-8 divide-y divide-slate-100 dark:divide-slate-800/80 font-mono text-xs sm:text-sm">
+            
+            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-2">
+              <span class="text-slate-800 dark:text-slate-200 truncate">Real estate lead intake & AI scoring</span>
+              <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+                <span class="text-slate-600 dark:text-slate-400 font-bold text-xs">6 hrs/wk</span>
+                <span class="text-[9px] sm:text-[10px] text-cyan-700 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-950/70 border border-cyan-200 dark:border-cyan-800 px-2 py-0.5 rounded font-bold">
+                  AUTONOMOUS
+                </span>
+              </div>
+            </div>
+
+            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-2">
+              <span class="text-slate-800 dark:text-slate-200 truncate">Airtable & CRM webhook sync</span>
+              <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+                <span class="text-slate-600 dark:text-slate-400 font-bold text-xs">5 hrs/wk</span>
+                <span class="text-[9px] sm:text-[10px] text-cyan-700 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-950/70 border border-cyan-200 dark:border-cyan-800 px-2 py-0.5 rounded font-bold">
+                  AUTONOMOUS
+                </span>
+              </div>
+            </div>
+
+            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-2">
+              <span class="text-slate-800 dark:text-slate-200 truncate">AI web scraping & competitor market pricing</span>
+              <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+                <span class="text-slate-600 dark:text-slate-400 font-bold text-xs">4 hrs/wk</span>
+                <span class="text-[9px] sm:text-[10px] text-cyan-700 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-950/70 border border-cyan-200 dark:border-cyan-800 px-2 py-0.5 rounded font-bold">
+                  AUTONOMOUS
+                </span>
+              </div>
+            </div>
+
+            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-2">
+              <span class="text-slate-800 dark:text-slate-200 truncate">Client negotiations & high-touch closings</span>
+              <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+                <span class="text-slate-600 dark:text-slate-400 font-bold text-xs">7 hrs/wk</span>
+                <span class="text-[9px] sm:text-[10px] text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/70 border border-amber-200 dark:border-amber-800 px-2 py-0.5 rounded font-bold">
+                  HUMAN TOUCH
+                </span>
+              </div>
+            </div>
+
+            <div class="py-3 sm:py-3.5 flex items-center justify-between gap-2">
+              <span class="text-slate-800 dark:text-slate-200 truncate">Meeting summarization to Notion</span>
+              <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+                <span class="text-slate-600 dark:text-slate-400 font-bold text-xs">3 hrs/wk</span>
+                <span class="text-[9px] sm:text-[10px] text-cyan-700 dark:text-cyan-400 bg-cyan-50 dark:bg-cyan-950/70 border border-cyan-200 dark:border-cyan-800 px-2 py-0.5 rounded font-bold">
+                  AUTONOMOUS
+                </span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FEATURED AUTOMATION WORKFLOWS SECTION WITH YOUR PROJECT SCREENSHOTS -->
+  <section id="work" class="py-16 sm:py-28 bg-slate-50/60 dark:bg-[#06080E] border-t border-slate-200 dark:border-slate-800/80 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-10">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12">
+        <div>
+          <div class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-cyan-600 dark:text-cyan-400 mb-3 font-semibold">
+            <span>● 04. PRODUCTION WORKFLOWS</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-950 dark:text-white tracking-tight">
+            Battle-tested automation systems.
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-2 font-mono">
+            Click any workflow diagram below to expand into full-screen high-resolution view.
+          </p>
+        </div>
+        
+        <!-- Filter Tabs -->
+        <div class="mt-5 md:mt-0 flex flex-wrap gap-1.5 sm:gap-2">
+          <button class="filter-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs font-mono font-bold bg-cyan-500 text-slate-950 transition-all" data-filter="all">ALL (5)</button>
+          <button class="filter-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs font-mono bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-800 hover:text-black dark:hover:text-white transition-all" data-filter="n8n">n8n</button>
+          <button class="filter-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs font-mono bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-800 hover:text-black dark:hover:text-white transition-all" data-filter="make">Make</button>
+          <button class="filter-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs font-mono bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-800 hover:text-black dark:hover:text-white transition-all" data-filter="real-estate">Real Estate</button>
+          <button class="filter-btn px-3 sm:px-4 py-1.5 rounded-xl text-xs font-mono bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-800 hover:text-black dark:hover:text-white transition-all" data-filter="ai">AI / Groq</button>
+        </div>
+      </div>
+
+      <!-- 5 Project Cards Grid (Fully Responsive: 1 col mobile, 2 col tablet, 3 col desktop) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- ===================================================================
+             PROJECT 1: Real-Time AI Lead Response & Qualification System (n8n)
+             =================================================================== -->
+        <div class="project-card rounded-2xl overflow-hidden flex flex-col group" data-category="n8n real-estate ai">
+          
+          <div class="px-4 sm:px-5 py-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/80 flex items-center justify-between font-mono text-xs">
+            <span class="text-cyan-700 dark:text-cyan-400 font-bold uppercase tracking-wider text-[11px] sm:text-xs">PROJECT 01 · REAL ESTATE</span>
+            <span class="px-2 py-0.5 rounded text-[10px] bg-cyan-100 dark:bg-cyan-950 text-cyan-800 dark:text-cyan-300 border border-cyan-300 dark:border-cyan-800 font-bold">n8n</span>
+          </div>
+
+          <!-- Project Screenshot with Interactive Lightbox Zoom Trigger -->
+          <div class="project-image-box cursor-pointer aspect-video relative" onclick="openLightbox('images/project-1-lead-response.png', 'Real-Time AI Lead Response & Qualification System — n8n Workflow')">
+            <img src="images/project-1-lead-response.png" alt="Real-Time AI Lead Response & Qualification System Architecture" class="w-full h-full object-cover object-center" loading="lazy">
+            <div class="zoom-overlay absolute inset-0 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center">
+              <span class="px-3 py-1.5 rounded-full bg-cyan-500/90 text-slate-950 font-mono text-xs font-bold flex items-center gap-1.5 shadow-lg">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                Zoom Architecture
+              </span>
+            </div>
+          </div>
+
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-white dark:bg-slate-950/40">
+            <div>
+              <div class="font-mono text-[10px] text-slate-500 dark:text-slate-400 mb-2 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1">
+                <span class="text-cyan-600 dark:text-cyan-400 font-semibold">Webhook</span> ➔ <span>Validation</span> ➔ <span>AI Score</span> ➔ <span class="text-emerald-600 dark:text-emerald-400 font-semibold">Priority Route</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2 leading-snug group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+                Real-Time AI Lead Response & Qualification System
+              </h3>
+              
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                Webhook intake, required-field validation, duplicate prevention, AI lead analysis, personalized response generation, data storage, priority routing, and smart follow-up logic.
+              </p>
+              
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">OpenAI</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Groq</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Sheets</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Airtable</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Gmail</span>
+              </div>
+            </div>
+
+            <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800/80 font-mono text-xs font-semibold text-cyan-600 dark:text-cyan-400 flex items-center justify-between">
+              <span>15 MIN → 30 SEC PER LEAD</span>
+              <span class="text-emerald-600 dark:text-emerald-400 text-[11px]">HOT/WARM/COLD</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+             PROJECT 2: Smart Lead Management System (Make)
+             =================================================================== -->
+        <div class="project-card rounded-2xl overflow-hidden flex flex-col group" data-category="make real-estate">
+          <div class="px-4 sm:px-5 py-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/80 flex items-center justify-between font-mono text-xs">
+            <span class="text-purple-700 dark:text-purple-400 font-bold uppercase tracking-wider text-[11px] sm:text-xs">PROJECT 02 · LEAD MANAGEMENT</span>
+            <span class="px-2 py-0.5 rounded text-[10px] bg-purple-100 dark:bg-purple-950 text-purple-800 dark:text-purple-300 border border-purple-300 dark:border-purple-800 font-bold">MAKE</span>
+          </div>
+
+          <!-- Project Screenshot -->
+          <div class="project-image-box cursor-pointer aspect-video relative" onclick="openLightbox('images/project-2-smart-lead-mgmt.png', 'Smart Lead Management System — Make + Google Sheets + Gmail Architecture')">
+            <img src="images/project-2-smart-lead-mgmt.png" alt="Smart Lead Management System Architecture" class="w-full h-full object-cover object-center" loading="lazy">
+            <div class="zoom-overlay absolute inset-0 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center">
+              <span class="px-3 py-1.5 rounded-full bg-cyan-500/90 text-slate-950 font-mono text-xs font-bold flex items-center gap-1.5 shadow-lg">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                Zoom Architecture
+              </span>
+            </div>
+          </div>
+
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-white dark:bg-slate-950/40">
+            <div>
+              <div class="font-mono text-[10px] text-slate-500 dark:text-slate-400 mb-2 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1">
+                <span class="text-purple-600 dark:text-purple-400 font-semibold">Google Sheets</span> ➔ <span>Filters</span> ➔ <span>Router</span> ➔ <span class="text-emerald-600 dark:text-emerald-400 font-semibold">Auto-Reply</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2 leading-snug group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
+                Smart Lead Management System
+              </h3>
+              
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                Google Sheets, Gmail, and multi-branch router workflow for continuous lead intake, validation filtering, priority classification, and automated email communication.
+              </p>
+              
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Make</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Google Sheets</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Gmail</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Routers</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Filters</span>
+              </div>
+            </div>
+
+            <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800/80 font-mono text-xs font-semibold text-purple-600 dark:text-purple-400 flex items-center justify-between">
+              <span>5 HRS → 15 MIN A WEEK</span>
+              <span class="text-emerald-600 dark:text-emerald-400 text-[11px]">ZERO DROPS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+             PROJECT 3: Airtable Records with Custom Webhook + Groq (Make)
+             =================================================================== -->
+        <div class="project-card rounded-2xl overflow-hidden flex flex-col group" data-category="make ai">
+          <div class="px-4 sm:px-5 py-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/80 flex items-center justify-between font-mono text-xs">
+            <span class="text-pink-700 dark:text-pink-400 font-bold uppercase tracking-wider text-[11px] sm:text-xs">PROJECT 03 · AIRTABLE AUTOMATION</span>
+            <span class="px-2 py-0.5 rounded text-[10px] bg-pink-100 dark:bg-pink-950 text-pink-800 dark:text-pink-300 border border-pink-300 dark:border-pink-800 font-bold">MAKE + GROQ</span>
+          </div>
+
+          <!-- Project Screenshot -->
+          <div class="project-image-box cursor-pointer aspect-video relative" onclick="openLightbox('images/project-3-airtable-groq.jpg', 'AI-Powered Airtable Record Automation — Built with Make, Custom Webhooks, Groq AI and Airtable')">
+            <img src="images/project-3-airtable-groq.jpg" alt="AI-Powered Airtable Record Automation Architecture" class="w-full h-full object-cover object-center" loading="lazy">
+            <div class="zoom-overlay absolute inset-0 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center">
+              <span class="px-3 py-1.5 rounded-full bg-cyan-500/90 text-slate-950 font-mono text-xs font-bold flex items-center gap-1.5 shadow-lg">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                Zoom Architecture
+              </span>
+            </div>
+          </div>
+
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-white dark:bg-slate-950/40">
+            <div>
+              <div class="font-mono text-[10px] text-slate-500 dark:text-slate-400 mb-2 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1">
+                <span class="text-cyan-600 dark:text-cyan-400 font-semibold">Custom Webhook</span> ➔ <span class="text-pink-600 dark:text-pink-400 font-semibold">Groq AI</span> ➔ <span>Decision Router</span> ➔ <span class="text-emerald-600 dark:text-emerald-400 font-semibold">Create / Update</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2 leading-snug group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors">
+                Create & Update Airtable Records with Custom Webhook + Groq
+              </h3>
+              
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                Webhook-driven pipeline utilizing ultra-fast Groq LLM inference for payload categorization, duplicate record search, and decision routing between record creation and updates.
+              </p>
+              
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Make</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Webhooks</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Groq AI</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Airtable</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Decision Router</span>
+              </div>
+            </div>
+
+            <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800/80 font-mono text-xs font-semibold text-pink-600 dark:text-pink-400 flex items-center justify-between">
+              <span>&lt; 200MS AI INFERENCE</span>
+              <span class="text-emerald-600 dark:text-emerald-400 text-[11px]">100% AUDITED</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+             PROJECT 4: AI Web Scraping with Google Sheets (Make)
+             =================================================================== -->
+        <div class="project-card rounded-2xl overflow-hidden flex flex-col group" data-category="make ai">
+          <div class="px-4 sm:px-5 py-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/80 flex items-center justify-between font-mono text-xs">
+            <span class="text-amber-700 dark:text-amber-400 font-bold uppercase tracking-wider text-[11px] sm:text-xs">PROJECT 04 · DATA EXTRACTION</span>
+            <span class="px-2 py-0.5 rounded text-[10px] bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800 font-bold">MAKE</span>
+          </div>
+
+          <!-- Project Screenshot -->
+          <div class="project-image-box cursor-pointer aspect-video relative" onclick="openLightbox('images/project-4-web-scraping.jpg', 'AI-Powered Web Scraping & Data Collection — Make, AI Processing, and Google Sheets Architecture')">
+            <img src="images/project-4-web-scraping.jpg" alt="AI-Powered Web Scraping & Data Collection Architecture" class="w-full h-full object-cover object-center" loading="lazy">
+            <div class="zoom-overlay absolute inset-0 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center">
+              <span class="px-3 py-1.5 rounded-full bg-cyan-500/90 text-slate-950 font-mono text-xs font-bold flex items-center gap-1.5 shadow-lg">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                Zoom Architecture
+              </span>
+            </div>
+          </div>
+
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-white dark:bg-slate-950/40">
+            <div>
+              <div class="font-mono text-[10px] text-slate-500 dark:text-slate-400 mb-2 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1">
+                <span>Data Source</span> ➔ <span>Web Scraping</span> ➔ <span class="text-purple-600 dark:text-purple-400 font-semibold">AI Format</span> ➔ <span class="text-emerald-600 dark:text-emerald-400 font-semibold">Sheets Storage</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2 leading-snug group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
+                AI Web Scraping with Google Sheets
+              </h3>
+              
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                AI-assisted web scraping workflow designed for targeted data collection, sanitization, markdown-to-JSON clean fields formatting, and structured storage directly into Google Sheets.
+              </p>
+              
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Make</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Web Scraping</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">AI Processing</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Google Sheets</span>
+              </div>
+            </div>
+
+            <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800/80 font-mono text-xs font-semibold text-amber-600 dark:text-amber-400 flex items-center justify-between">
+              <span>ZERO MANUAL COPYING</span>
+              <span class="text-emerald-600 dark:text-emerald-400 text-[11px]">SCHEDULED AUTO</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================================================================
+             PROJECT 5: AI Meeting Notes — n8n + Notion
+             =================================================================== -->
+        <div class="project-card rounded-2xl overflow-hidden flex flex-col group" data-category="n8n ai">
+          <div class="px-4 sm:px-5 py-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/80 flex items-center justify-between font-mono text-xs">
+            <span class="text-cyan-700 dark:text-cyan-400 font-bold uppercase tracking-wider text-[11px] sm:text-xs">PROJECT 05 · PRODUCTIVITY</span>
+            <span class="px-2 py-0.5 rounded text-[10px] bg-cyan-100 dark:bg-cyan-950 text-cyan-800 dark:text-cyan-300 border border-cyan-300 dark:border-cyan-800 font-bold">n8n + NOTION</span>
+          </div>
+
+          <!-- Project Screenshot -->
+          <div class="project-image-box cursor-pointer aspect-video relative" onclick="openLightbox('images/project-5-notion-meeting-notes.png', 'AI Meeting Notes Automation — n8n + Notion Pipeline Architecture')">
+            <img src="images/project-5-notion-meeting-notes.png" alt="AI Meeting Notes Automation Architecture" class="w-full h-full object-cover object-center" loading="lazy">
+            <div class="zoom-overlay absolute inset-0 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center">
+              <span class="px-3 py-1.5 rounded-full bg-cyan-500/90 text-slate-950 font-mono text-xs font-bold flex items-center gap-1.5 shadow-lg">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                Zoom Architecture
+              </span>
+            </div>
+          </div>
+
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-white dark:bg-slate-950/40">
+            <div>
+              <div class="font-mono text-[10px] text-slate-500 dark:text-slate-400 mb-2 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1">
+                <span>File Upload</span> ➔ <span>Text Extract</span> ➔ <span class="text-cyan-600 dark:text-cyan-400 font-semibold">AI Digest</span> ➔ <span class="text-emerald-600 dark:text-emerald-400 font-semibold">Notion Database</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2 leading-snug group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+                AI Meeting Notes & Action Item Pipeline
+              </h3>
+              
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                File upload and text extraction pipeline that transforms raw audio/transcripts into structured meeting summaries, key takeaways, decisions, and actionable tasks into Notion databases.
+              </p>
+              
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">n8n</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">Notion API</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">AI / LLM</span>
+                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-800">File Extraction</span>
+              </div>
+            </div>
+
+            <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800/80 font-mono text-xs font-semibold text-cyan-600 dark:text-cyan-400 flex items-center justify-between">
+              <span>INSTANT MEETING DIGEST</span>
+              <span class="text-emerald-600 dark:text-emerald-400 text-[11px]">AUTO-TAGGED</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Request Card -->
+        <div class="project-card rounded-2xl overflow-hidden flex flex-col border-dashed border-2 border-slate-300 dark:border-slate-800 bg-white/50 dark:bg-slate-950/20 justify-center p-6 sm:p-8 text-center items-center">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-cyan-600 dark:text-cyan-400 mb-4 shadow-sm">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+            </svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2">Have a Custom Flow?</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mb-6 max-w-xs">
+            Whether it's complex HTTP webhooks, proprietary CRM connectors, or multi-agent LLM loops, we architect tailored workflows for your exact stack.
+          </p>
+          <a href="#contact" class="px-5 py-2.5 rounded-xl text-xs font-mono font-bold bg-slate-100 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-cyan-500 text-slate-900 dark:text-cyan-300 transition-all">
+            Discuss Your System →
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- TECHNICAL MATRIX & STACK ECOSYSTEM -->
+  <section id="skills" class="py-16 sm:py-24 bg-[#F8FAFC] dark:bg-[#080B11] bg-canvas-dots border-t border-slate-200 dark:border-slate-800/80 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-10">
+      
+      <div class="max-w-3xl mb-12 sm:mb-16">
+        <div class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-cyan-600 dark:text-cyan-400 mb-3 font-semibold">
+          <span>● 05. TECHNICAL MATRIX</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-950 dark:text-white tracking-tight mb-3 sm:mb-4">
+          The Automation Engineering Stack.
+        </h2>
+        <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-base leading-relaxed">
+          Deep hands-on experience debugging authentication tokens, webhook payloads, data transformation quirks, and ensuring rock-solid uptime under high message volume.
+        </p>
+      </div>
+
+      <!-- 4-Column Grid (1 col on mobile, 2 col tablet, 4 col desktop) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        
+        <!-- Col 1: Platforms -->
+        <div class="glass-panel p-5 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <div class="font-mono text-xs uppercase tracking-wider text-cyan-700 dark:text-cyan-400 font-bold mb-4 flex items-center justify-between">
+            <span>AUTOMATION ENGINES</span>
+            <span>01</span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-slate-700 dark:text-slate-300">
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan-500 shrink-0"></span> n8n (Self-hosted & Cloud)
+            </li>
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span> Make (Integromat)
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Real-time Webhooks
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> REST APIs & HTTP Nodes
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> JSON Payload Handling
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Logic -->
+        <div class="glass-panel p-5 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <div class="font-mono text-xs uppercase tracking-wider text-purple-700 dark:text-purple-400 font-bold mb-4 flex items-center justify-between">
+            <span>WORKFLOW LOGIC</span>
+            <span>02</span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-slate-700 dark:text-slate-300">
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span> Multi-Branch Routers
+            </li>
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span> Conditional Business Logic
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Custom Error Handling
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Scheduled & Wait Triggers
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Code / Function Nodes (JS)
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 3: AI Stack -->
+        <div class="glass-panel p-5 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <div class="font-mono text-xs uppercase tracking-wider text-pink-700 dark:text-pink-400 font-bold mb-4 flex items-center justify-between">
+            <span>AI & LLM STACK</span>
+            <span>03</span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-slate-700 dark:text-slate-300">
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-pink-500 shrink-0"></span> OpenAI (GPT-4o & Assistants)
+            </li>
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-pink-500 shrink-0"></span> Groq Cloud (Low-latency)
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Autonomous AI Agents
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Prompt Engineering & Tuning
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Output Schema Validation
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Connected Tools -->
+        <div class="glass-panel p-5 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <div class="font-mono text-xs uppercase tracking-wider text-emerald-700 dark:text-emerald-400 font-bold mb-4 flex items-center justify-between">
+            <span>BUSINESS ECOSYSTEM</span>
+            <span>04</span>
+          </div>
+          <ul class="space-y-2.5 font-mono text-xs text-slate-700 dark:text-slate-300">
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span> Airtable Databases & Scripts
+            </li>
+            <li class="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span> Notion Workspaces & DBs
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Google Sheets & Workspace
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Slack & Gmail Notifications
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0"></span> Postman API Testing
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- QUESTIONS, ANSWERED (Tech FAQ Accordion) -->
+  <section id="faq" class="py-16 sm:py-24 bg-white dark:bg-[#06080E] border-t border-slate-200 dark:border-slate-800/80 transition-colors">
+    <div class="max-w-4xl mx-auto px-4 sm:px-10">
+      
+      <div class="mb-10 sm:mb-14">
+        <div class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-cyan-600 dark:text-cyan-400 mb-3 font-semibold">
+          <span>● 06. ARCHITECTURE FAQ</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-slate-950 dark:text-white tracking-tight">
+          Questions, answered.
+        </h2>
+      </div>
+
+      <div class="border-t border-slate-200 dark:border-slate-800 divide-y divide-slate-200 dark:divide-slate-800">
+        
+        <!-- Item 1 -->
+        <div class="faq-item py-5 sm:py-6">
+          <button class="faq-trigger w-full flex items-center justify-between text-left focus:outline-none group gap-3">
+            <span class="text-sm sm:text-lg font-bold text-slate-900 dark:text-slate-100 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+              Which of our processes should we automate first?
+            </span>
+            <span class="faq-icon font-mono text-2xl font-light text-cyan-600 dark:text-cyan-400 shrink-0 leading-none">+</span>
+          </button>
+          <div class="faq-answer text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-mono">
+            We prioritize tasks with high volume, predictable rules, and immediate business ROI—such as instant real-time lead qualification, synchronizing data between webhooks and CRM/Airtable, and routing emergency notifications. The goal is always to deliver an immediate win in week one before expanding into complex predictive pipelines.
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="faq-item py-5 sm:py-6">
+          <button class="faq-trigger w-full flex items-center justify-between text-left focus:outline-none group gap-3">
+            <span class="text-sm sm:text-lg font-bold text-slate-900 dark:text-slate-100 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+              Can you connect our CRM, Airtable, Google Sheets, and email tools?
+            </span>
+            <span class="faq-icon font-mono text-2xl font-light text-cyan-600 dark:text-cyan-400 shrink-0 leading-none">+</span>
+          </button>
+          <div class="faq-answer text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-mono">
+            Yes. As long as a tool has an API or webhook support (such as HubSpot, Salesforce, Airtable, Google Workspace, Slack, Notion, or custom internal databases), n8n and Make can seamlessly communicate, parse payloads, handle token authentications, and ensure data integrity across systems.
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="faq-item py-5 sm:py-6">
+          <button class="faq-trigger w-full flex items-center justify-between text-left focus:outline-none group gap-3">
+            <span class="text-sm sm:text-lg font-bold text-slate-900 dark:text-slate-100 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+              What happens when an automation meets unexpected input or edge cases?
+            </span>
+            <span class="faq-icon font-mono text-2xl font-light text-cyan-600 dark:text-cyan-400 shrink-0 leading-none">+</span>
+          </button>
+          <div class="faq-answer text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-mono">
+            Every production workflow includes robust error-handling branches. If an edge-case payload, network timeout, or ambiguous LLM response occurs, the workflow safely isolates the record, logs the error details, triggers a designated fallback, and routes an immediate Slack/email notification to your human team for quick review without crashing the pipeline.
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="faq-item py-5 sm:py-6">
+          <button class="faq-trigger w-full flex items-center justify-between text-left focus:outline-none group gap-3">
+            <span class="text-sm sm:text-lg font-bold text-slate-900 dark:text-slate-100 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+              Will we own the automations, credentials, and code?
+            </span>
+            <span class="faq-icon font-mono text-2xl font-light text-cyan-600 dark:text-cyan-400 shrink-0 leading-none">+</span>
+          </button>
+          <div class="faq-answer text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-mono">
+            100% yes. Workflows are built directly inside your own n8n or Make organization, using your own API credentials. You receive full administrative ownership, complete exported JSON blueprints, and zero vendor lock-in.
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="faq-item py-5 sm:py-6">
+          <button class="faq-trigger w-full flex items-center justify-between text-left focus:outline-none group gap-3">
+            <span class="text-sm sm:text-lg font-bold text-slate-900 dark:text-slate-100 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+              Do you provide ongoing support once an automation is live?
+            </span>
+            <span class="faq-icon font-mono text-2xl font-light text-cyan-600 dark:text-cyan-400 shrink-0 leading-none">+</span>
+          </button>
+          <div class="faq-answer text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-mono">
+            Yes. Every project includes a post-launch monitoring window, complete workflow documentation, and a recorded video walk-through explaining the architecture so your team feels totally confident managing and observing operations.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- CONTACT & DEPLOYMENT HUB -->
+  <section id="contact" class="bg-slate-900 dark:bg-[#080B11] text-white py-16 sm:py-24 border-t border-slate-800 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-16">
+        
+        <!-- Left: Direct Info -->
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-cyan-400 mb-3 font-semibold">
+            <span>● 07. INITIATE DEPLOYMENT</span>
+          </div>
+
+          <h2 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
+            Let's build your autonomous workflow.
+          </h2>
+
+          <p class="text-slate-300 dark:text-slate-400 text-xs sm:text-base leading-relaxed mb-6 sm:mb-8">
+            Whether you want to automate real estate lead qualification, connect multi-app databases, or eliminate manual bottlenecks in your business, I'm ready to engineer your system.
+          </p>
+
+          <!-- Direct Cards -->
+          <div class="space-y-3 sm:space-y-4">
+            
+            <!-- Email -->
+            <div class="p-3.5 sm:p-4 rounded-xl bg-slate-950/70 border border-slate-800 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 truncate">
+                <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-cyan-950 border border-cyan-800 flex items-center justify-center text-cyan-400 shrink-0">
+                  <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div class="truncate">
+                  <div class="text-[9px] sm:text-[10px] font-mono text-slate-400 uppercase">Direct Email</div>
+                  <a href="mailto:attiqueshafeeq246@gmail.com" class="text-xs sm:text-sm font-mono font-medium text-white hover:text-cyan-400 transition-colors truncate block">
+                    attiqueshafeeq246@gmail.com
+                  </a>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('attiqueshafeeq246@gmail.com', 'Email copied!')" class="text-xs font-mono text-slate-400 hover:text-white px-2.5 py-1 rounded bg-slate-800 border border-slate-700 transition-colors shrink-0">
+                Copy
+              </button>
+            </div>
+
+            <!-- Phone -->
+            <div class="p-3.5 sm:p-4 rounded-xl bg-slate-950/70 border border-slate-800 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 truncate">
+                <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-emerald-950 border border-emerald-800 flex items-center justify-center text-emerald-400 shrink-0">
+                  <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div class="truncate">
+                  <div class="text-[9px] sm:text-[10px] font-mono text-slate-400 uppercase">Direct Phone / WhatsApp</div>
+                  <a href="tel:03281144341" class="text-xs sm:text-sm font-mono font-medium text-white hover:text-emerald-400 transition-colors truncate block">
+                    03281144341
+                  </a>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('03281144341', 'Phone copied!')" class="text-xs font-mono text-slate-400 hover:text-white px-2.5 py-1 rounded bg-slate-800 border border-slate-700 transition-colors shrink-0">
+                Copy
+              </button>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex items-center gap-2.5 sm:gap-3 pt-1">
+              <a href="https://linkedin.com/in/muhammad-attique-96a719372" target="_blank" rel="noopener noreferrer" class="flex-1 p-2.5 sm:p-3 rounded-xl bg-slate-950/70 border border-slate-800 hover:border-cyan-400 text-center font-mono text-xs text-slate-200 transition-colors flex items-center justify-center gap-1.5">
+                <span>LinkedIn</span>
+                <span class="text-slate-500">↗</span>
+              </a>
+              <a href="https://github.com/Attique-dash" target="_blank" rel="noopener noreferrer" class="flex-1 p-2.5 sm:p-3 rounded-xl bg-slate-950/70 border border-slate-800 hover:border-cyan-400 text-center font-mono text-xs text-slate-200 transition-colors flex items-center justify-center gap-1.5">
+                <span>GitHub</span>
+                <span class="text-slate-500">↗</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: Message Form -->
+        <div class="lg:col-span-6">
+          <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-5 sm:p-8">
+            <h3 class="text-base sm:text-lg font-bold text-white mb-1">Initiate Project Discussion</h3>
+            <p class="text-xs font-mono text-slate-400 mb-5 sm:mb-6">Describe the workflow you want to automate or integrate.</p>
+
+            <!-- Success Notification Alert Box -->
+            <div id="contact-success-box" class="hidden mb-5 p-4 rounded-xl bg-emerald-950/80 border border-emerald-500/60 text-emerald-300 font-mono text-xs">
+              <div class="flex items-center gap-2 font-bold mb-1 text-emerald-200">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                SPECIFICATION TRANSMITTED SUCCESSFULLY
+              </div>
+              <p class="text-[11px] text-emerald-400/90 leading-relaxed">
+                Thank you! Your automation inquiry has been dispatched to Muhammad's inbox (attiqueshafeeq246@gmail.com). You will receive an analysis within 2-4 hours.
+              </p>
+            </div>
+
+            <!-- Error / Offline Fallback Box -->
+            <div id="contact-error-box" class="hidden mb-5 p-4 rounded-xl bg-amber-950/80 border border-amber-500/60 text-amber-300 font-mono text-xs">
+              <div class="flex items-center gap-2 font-bold mb-1 text-amber-200">
+                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                TRANSMISSION FALLBACK
+              </div>
+              <p class="text-[11px] text-amber-400/90 leading-relaxed mb-3">
+                If the direct API dispatch was blocked by a browser extension or firewall, click below to open and send directly via your email client:
+              </p>
+              <a id="mailto-fallback-link" href="mailto:attiqueshafeeq246@gmail.com" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs hover:bg-amber-400 transition-colors">
+                <span>Send via Email Client</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <form id="contact-form" class="space-y-3.5 sm:space-y-4 font-mono text-xs">
+              <div>
+                <label class="block text-slate-400 uppercase mb-1">Your Name</label>
+                <input type="text" name="name" required placeholder="Alex Mercer" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-3.5 sm:px-4 py-2.5 text-white placeholder-slate-600 focus:outline-none focus:border-cyan-400 transition-colors">
+              </div>
+
+              <div>
+                <label class="block text-slate-400 uppercase mb-1">Email Address</label>
+                <input type="email" name="email" required placeholder="alex@company.com" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-3.5 sm:px-4 py-2.5 text-white placeholder-slate-600 focus:outline-none focus:border-cyan-400 transition-colors">
+              </div>
+
+              <div>
+                <label class="block text-slate-400 uppercase mb-1">Pipeline Requirement</label>
+                <select name="pipeline" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-3.5 sm:px-4 py-2.5 text-slate-300 focus:outline-none focus:border-cyan-400 transition-colors">
+                  <option value="real-estate">Real Estate Lead Qualification & Routing</option>
+                  <option value="n8n-make">n8n / Make Workflow Build</option>
+                  <option value="airtable-crm">CRM & Airtable Synchronization</option>
+                  <option value="operations-audit">Full Automation ROI Review</option>
+                  <option value="custom">Other Custom AI Workflow</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-slate-400 uppercase mb-1">Workflow Description</label>
+                <textarea name="message" rows="4" required placeholder="Describe the manual steps you want automated, input sources, or target CRMs..." class="w-full bg-slate-900 border border-slate-800 rounded-xl px-3.5 sm:px-4 py-2.5 text-white placeholder-slate-600 focus:outline-none focus:border-cyan-400 transition-colors"></textarea>
+              </div>
+
+              <button id="contact-submit-btn" type="submit" class="w-full py-3.5 rounded-xl font-bold bg-cyan-500 text-slate-950 hover:bg-cyan-400 shadow-lg shadow-cyan-500/20 flex items-center justify-center gap-2 mt-2 transition-all disabled:opacity-70 disabled:cursor-not-allowed">
+                <span id="contact-btn-text" class="flex items-center gap-1.5">
+                  <span>Submit Workflow Spec</span>
+                  <span>→</span>
+                </span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bar -->
+      <div class="mt-16 sm:mt-20 pt-6 sm:pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500 text-center sm:text-left">
+        <div>
+          © 2026 Muhammad Attique · AI Automation Specialist
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-slate-400">
+          <span>n8n</span>
+          <span>•</span>
+          <span>Make</span>
+          <span>•</span>
+          <span>Groq & OpenAI</span>
+          <span>•</span>
+          <span>Real Estate Ops</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       IMAGE LIGHTBOX MODAL (Click to Zoom Full-Resolution Architecture Diagrams)
+       ========================================================================= -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/90 backdrop-blur-md">
+    <div id="lightbox-backdrop" class="absolute inset-0"></div>
+    
+    <div class="relative max-w-6xl w-full flex flex-col items-center z-10">
+      
+      <!-- Close button -->
+      <button id="lightbox-close" class="absolute -top-10 sm:-top-12 right-0 sm:right-2 text-white/80 hover:text-white p-2 text-2xl font-mono focus:outline-none" aria-label="Close Preview">
+        ✕
+      </button>
+
+      <!-- Zoomed Image -->
+      <img id="lightbox-img" src="" alt="Project Architecture Preview" class="rounded-xl border border-slate-700/80 object-contain max-h-[75vh] sm:max-h-[82vh]">
+      
+      <!-- Caption -->
+      <div id="lightbox-caption" class="text-xs font-mono text-slate-200 mt-3 text-center bg-slate-900/95 px-5 py-2 rounded-full border border-slate-700 max-w-xl truncate shadow-xl">
+        Workflow Architecture Diagram
+      </div>
+      
+      <div class="text-[10px] font-mono text-slate-400 mt-1">Press ESC or click anywhere outside to close</div>
+    </div>
+  </div>
+
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 bg-slate-900 text-white px-5 py-3 rounded-xl shadow-2xl border border-cyan-500/50 flex items-center gap-3 text-xs font-mono">
+    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- Custom Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
